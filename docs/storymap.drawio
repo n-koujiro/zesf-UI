@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="NJhhss_HWk7xthYCOael" name="ページ-1">
-        <mxGraphModel dx="2574" dy="616" grid="1" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1475" dy="524" grid="1" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -115,7 +115,7 @@
                 <mxCell id="A4vkQ4cKwfMawfSvZTHm-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="▢車の詳細にある比較ボタンを押す" vertex="1">
                     <mxGeometry height="60" width="120" x="1040" y="330" as="geometry"/>
                 </mxCell>
-                <mxCell id="D6XYWHxtMhkBQs5T6lRM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span&gt;▢htmlで車種へのリンクをあつめたページをつくる&lt;/span&gt;" vertex="1">
+                <mxCell id="D6XYWHxtMhkBQs5T6lRM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span&gt;✅htmlで車種へのリンクをあつめたページをつくる&lt;/span&gt;" vertex="1">
                     <mxGeometry height="60" width="120" x="-260" y="330" as="geometry"/>
                 </mxCell>
                 <mxCell id="D6XYWHxtMhkBQs5T6lRM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span&gt;車種へのリンクをクリックすると、その車種の写真の一覧ページが表示される&lt;/span&gt;" vertex="1">

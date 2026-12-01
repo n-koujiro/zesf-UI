@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 32px;
+  background: #f4f1e9;
+  color: #202a2d;
+  font-family: sans-serif;
+  line-height: 1.7;
+}
+
+h1 {
+  color: #263b39;
+}
+
+ul { 
+  max-width: 600px;
+  padding-left: 24px;
+}
+
+li {
+  margin: 12px 0;
+}
+
+a {
+  color: #a0442d;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #6d281b;
+}

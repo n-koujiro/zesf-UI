@@ -1,0 +1,20 @@
+# CSSで学んだこと
+- body : 全体
+- margin: 0;   外側の余白をなくす
+- padding: 0px; ページの内側に▢pxの余白をつける
+- background: #色; 背景色にする
+- color: #色; 基本文字色にする
+- font-family: sans-serif; ゴシック系フォントにする
+- line-height: 0; 行の間隔を文字の高さを何倍かにする
+- h1: 大見出し
+   - color: #色 ;見出しを何色かにする
+- ul: 箇条書きのリスト全体
+　- max-width: 0px; 横幅を最大、□pxにする
+　- padding-left: 0px; 左側に□pxの空白をつける
+- li: リスト項目
+   - margin: 0px 0; 項目の上下に□pxの間隔をつける
+- a: リンク
+  - color: #色 ; リンクを何色かにする
+  - font-width : bold; リンク文字を太字にする
+- a:hover : マウスカーソルをリンクに重ねたとき
+  - color: #色 ; リンクを何色かにする
